@@ -10,4 +10,18 @@
     <h2>🥔 0 ziemniaków</h2>
     <button>KLIKNIJ ZIEMNIAKA</button>
 </body>
+<h2>
+        Ziemniaki: <span id="counter">0</span>
+    </h2>
+    <button onclick="addPotato()">
+        KLIKNIJ ZIEMNIAKA 🥔
+    </button>
+    <script>
+        let potatoes = 0;
+        function addPotato() {
+            potatoes = potatoes + 1;
+            document.getElementById("counter").textContent = potatoes;}
+    </script>
+</body>
 </html>
+
